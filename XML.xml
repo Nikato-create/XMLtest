@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scout_Association_Membership_Form>
+    <Member Number="a1" Gender="M" Religion="Christian" Section="Scout">
+        <name>Fred Moonstone</name>
+        <address>
+            <Line_1>12 Watling Street</Line_1>
+            <Line_2/>
+            <Town>Belshill</Town>
+            <Postcode>ML2 ABC</Postcode>
+        </address>
+        <Date_of_birth>1/1/1998</Date_of_birth>
+        <Date_joined>12/6/2005</Date_joined>
+        <Contact_phone_numbers>
+            <Mobile>0780 123456</Mobile>
+            <Home>01698 123456</Home>
+        </Contact_phone_numbers>
+        <Progress_badges>
+            <Badge>Promise Challenge</Badge>
+            <Badge>Outdoor Challenge</Badge>
+        </Progress_badges>
+        <Activity_badges>
+            <Badge>Emergency Aid</Badge>
+        </Activity_badges>
+    </Member>
+
+    <Member Number="a2" Gender="F" Religion="Christian" Section="Cub Scout">
+        <name>Wilma Moonstone</name>
+        <address>
+            <Line_1>12 Watling Street</Line_1>
+            <Line_2/>
+            <Town>Belshill</Town>
+            <Postcode>ML2 ABC</Postcode>
+        </address>
+        <Date_of_birth>1/1/1999</Date_of_birth>
+        <Date_joined>12/6/2006</Date_joined>
+        <Contact_phone_numbers>
+            <Mobile>0780 123456</Mobile>
+            <Home>01698 123456</Home>
+        </Contact_phone_numbers>
+        <Progress_badges>
+            <Badge>Promise Challenge</Badge>
+        </Progress_badges>
+        <Activity_badges>
+            <Badge>Emergency Aid</Badge>
+            <Badge>Information Technology</Badge>
+        </Activity_badges>
+    </Member>
+
+    <Member Number="a3" Gender="M" Religion="Muslim" Section="Beaver">
+        <name>Barney Debris</name>
+        <address>
+            <Line_1>1 Birmingham Place</Line_1>
+            <Line_2>The Quarry</Line_2>
+            <Town>Birmingham</Town>
+            <Postcode>BB1 123</Postcode>
+        </address>
+        <Date_of_birth>1/1/2002</Date_of_birth>
+        <Date_joined>12/6/2009</Date_joined>
+        <Contact_phone_numbers>
+            <Mobile>0780 111111</Mobile>
+            <Home>01698 111111</Home>
+            <Work>01234 567899</Work>
+        </Contact_phone_numbers>
+        <Progress_badges>
+            <Badge>Promise Challenge</Badge>
+        </Progress_badges>
+        <Activity_badges/>
+    </Member>
+</Scout_Association_Membership_Form>
